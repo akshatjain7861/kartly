@@ -11,7 +11,9 @@ import { stripeEnabled } from './utils/stripe.js';
 
 export function createApp() {
   const app = express();
-  const allowed = (process.env.CLIENT_URL || 'http://localhost:5173').split(',').map((s) => s.trim());
+  const allowed = (process.env.CLIENT_URL || 'http://localhost:5173').split(',')
+    .map((s) => s.trim().replace(/\/+$/, '')) // "https://site.app/" must match the Origin "https://site.app"
+    .filter(Boolean);
 
   app.set('trust proxy', 1); // behind Render's proxy, for correct rate limiting
   app.use(helmet());

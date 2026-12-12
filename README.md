@@ -2,7 +2,9 @@
 
 A full-stack e-commerce store built with **MongoDB, Express, React and Node.js**: product catalogue with search and filters, cart, JWT authentication, checkout with Stripe (test mode) or cash on delivery, order tracking and an admin dashboard.
 
-**Live demo:** _add your Vercel URL here_ · **API:** _add your Render URL here_
+**Live demo:** https://kartly-umber.vercel.app · **API:** https://kartly-api.onrender.com/api/health
+
+> The API runs on Render's free tier, so the first load after a quiet period can take up to a minute while it wakes up.
 
 | Demo account | Email | Password |
 |---|---|---|

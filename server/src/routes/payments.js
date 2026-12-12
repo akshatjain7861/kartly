@@ -24,7 +24,7 @@ router.post(
     const order = await ownOrder(req);
     if (order.isPaid) throw new HttpError(400, 'Order is already paid');
 
-    const clientUrl = (process.env.CLIENT_URL || '').split(',')[0].trim();
+    const clientUrl = (process.env.CLIENT_URL || '').split(',')[0].trim().replace(/\/+$/, '');
     const lineItems = order.items.map((i) => ({
       quantity: i.qty,
       price_data: {
