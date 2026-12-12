@@ -11,6 +11,12 @@ A full-stack e-commerce store built with **MongoDB, Express, React and Node.js**
 | Customer | demo@kartly.dev | Demo@12345 |
 | Admin | admin@kartly.dev | value of `ADMIN_PASSWORD` |
 
+## Screenshots
+
+| Home | Shop | Product |
+|---|---|---|
+| ![Home](screenshots/01-home.png) | ![Shop](screenshots/02-shop.png) | ![Product](screenshots/03-product.png) |
+
 ## Features
 
 **Store**
